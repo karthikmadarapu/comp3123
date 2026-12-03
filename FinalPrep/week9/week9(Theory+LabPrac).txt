@@ -1,0 +1,12 @@
+
+what is react? 
+- React is a js library which is lightweight and easy too integrate.
+- React uses virtual dom which is lighter version of the original dom and virtual dom is built on top of the js. 
+- React can u used as client side in most of the cases, but it is fusion of client side with the server side builing environment. 
+- React is fast and lightweight 
+- Webpack is a module packaging usable, with production and development. 
+- Babel is a compiler and transpiler which features are compiling ES5 to ES6 code. 
+- Vite is one of the ui/ux client side development packaging vendor 
+- React was built in facebook labs aka Meta by Jordan Walke. 
+
+
