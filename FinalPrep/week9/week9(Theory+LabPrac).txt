@@ -10,3 +10,28 @@ what is react?
 - React was built in facebook labs aka Meta by Jordan Walke. 
 
 
+STATES:
+- States are stored in constructors and property values are stored in states. 
+- It can be set using the setState function and that changes the property values for the component. 
+- Where as state act totally opposite to the props where they change inside the component inside the render function if possible. 
+
+
+
+PROPS:
+- Here is how props act ( props are immutable and they are passed from parent to child).
+- Props are paramters of components and used as arguments to the component. 
+- it's used outside the component that is child component and where as props are reffered to other environments outside of components 
+
+
+
+
+
+11111111111----- Small Application ------------111111111
+- TaskTracker/TaskManager which is the most common way to start with a CRUD and
+
+- here im creating an function where we are using react states as our today agenda and starting small creating an application. 
+
+1. we here creating a function which is taskTracker and 
+we are giving  empty inputText field and a list for setting tasks. 
+
+2. we gave a const variable for tracking remaining counts and by grabbing tasks and filtering the tasks by !done .length that means we are asking filter to filter out all the tasks that are not done and give me just of the length of the list. 
