@@ -1,0 +1,17 @@
+Week 10:
+- Welcome to week 10. 
+- React  components has lifecycle where you can manage and monitor the components. 
+- stage 1 Mounting
+- stage 2 Updation 
+- stage 3 Unmounting 
+
+- In React everything is based on Components and components are determined into two categories that are :
+1.Functional Components.
+Functional components are the functions which are given inside the jsx or js files and they cannot relate to other functional components whereas they are independent to themselves.
+Functional components are plain raw js Functions which takes props as their argument and react element. 
+2.Class components.
+Class components can be used with other class components which makes the statement simpler and understandable which is similar to oop where it can crete new object with using other class and similar. 
+
+React's Ui is pretty much built by components not one but multiple. 
+
+
